@@ -1,16 +1,15 @@
-## Hi there 👋
+## About me 👋
 
-<!--
-**tronski1022/Tronski1022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+- 🔭 I’m currently working on ... all of the python basics and early projects.
+- 🌱 I’m currently learning ... through mimo and self teaching by tutorial.
+- 👯 I’m looking to collaborate on ... projects that will help me find a job.
+- 🤔 I’m looking for help with ... becoming better at coding and learning more effectively.
+- 💬 Ask me about ... my current occupation.
+- 📫 How to reach me: ... trentwyczawski@gmail.com
+- ⚡ Fun fact: ... money today is worth more than money tomorrow!
+  
